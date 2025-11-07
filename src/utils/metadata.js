@@ -1,7 +1,7 @@
 export const siteConfig = {
-  name: 'Coastal Stays',
+  name: 'Fabrichini Rentals',
   description: 'Descubra os melhores imóveis para aluguel em Búzios (RJ) e Orlando (FL). Casas, apartamentos e lofts selecionados para suas férias perfeitas.',
-  url: 'https://coastal-stays.vercel.app',
+  url: 'https://fabrichini-rentals.vercel.app',
   ogImage: '/og-image.jpg',
   keywords: [
     'Búzios',
@@ -15,8 +15,8 @@ export const siteConfig = {
     'Rio de Janeiro',
     'Florida'
   ],
-  creator: 'Coastal Stays',
-  metadataBase: new URL('https://coastal-stays.vercel.app'),
+  creator: 'Fabrichini Rentals',
+  metadataBase: new URL('https://fabrichini-rentals.vercel.app'),
 };
 
 export function generatePropertyMetadata(property) {
@@ -25,7 +25,7 @@ export function generatePropertyMetadata(property) {
   const cityName = property.city === 'buzios' ? 'Búzios' : 'Orlando';
   
   return {
-    title: `${property.title} - ${cityName} | Coastal Stays`,
+    title: `${property.title} - ${cityName} | Fabrichini Rentals`,
     description: `${property.description.substring(0, 160)}...`,
     keywords: [
       property.title,
@@ -58,7 +58,7 @@ export function generatePropertyMetadata(property) {
       title: `${property.title} - ${cityName}`,
       description: property.description,
       images: [property.mainImage],
-      creator: '@coastalstays',
+      creator: '@fabrichinirentals',
     },
   };
 }
@@ -98,7 +98,7 @@ export const defaultMetadata = {
     title: siteConfig.name,
     description: siteConfig.description,
     images: [siteConfig.ogImage],
-    creator: '@coastalstays',
+    creator: '@fabrichinirentals',
   },
   robots: {
     index: true,

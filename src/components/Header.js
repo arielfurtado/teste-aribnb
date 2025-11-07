@@ -6,7 +6,7 @@ export default function Header() {
     <header className={styles.header}>
       <div className={styles.container}>
         <Link href="/" className={styles.logo}>
-          <h1>Coastal Stays</h1>
+          <h1>Fabrichini Rentals</h1>
           <span>Búzios & Orlando</span>
         </Link>
         

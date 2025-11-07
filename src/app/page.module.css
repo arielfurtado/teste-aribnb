@@ -140,7 +140,7 @@
   font-weight: 700;
   text-align: center;
   color: #111827;
-  margin: 0 0 3rem 0;
+  margin: 0 0 2.5rem 0;
 }
 
 /* Features Section */
@@ -187,12 +187,12 @@
 }
 
 .destinationSection {
-  margin-bottom: 4rem;
+  margin-bottom: 3.5rem;
 }
 
 .destinationHeader {
   text-align: center;
-  margin-bottom: 3rem;
+  margin-bottom: 2.5rem;
 }
 
 .destinationHeader h3 {
@@ -210,7 +210,7 @@
 
 .propertyGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 2rem;
 }
 
@@ -270,68 +270,126 @@
 }
 
 @media (max-width: 768px) {
-  .heroTitle {
-    font-size: 2rem;
+  .page {
+    padding: 0;
   }
-  
-  .heroSubtitle {
-    font-size: 1.1rem;
-  }
-  
-  .heroButtons {
-    justify-content: center;
-  }
-  
-  .heroImageGrid {
-    grid-template-columns: 1fr;
-    height: 300px;
-  }
-  
+
   .sectionTitle {
-    font-size: 2rem;
+    font-size: 1.75rem;
+    padding: 0 1rem;
   }
-  
-  .propertyGrid {
-    grid-template-columns: 1fr;
-  }
-  
-  .featureGrid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-  
+
   .container {
     padding: 0 1rem;
   }
-  
+
   .features,
   .destinations {
-    padding: 4rem 0;
+    padding: 2rem 0;
   }
-  
+
+  .featureGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .feature {
+    padding: 1.25rem;
+  }
+
+  .propertyGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .destinationSection {
+    margin-bottom: 2rem;
+  }
+
+  .destinationHeader {
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+  }
+
+  .destinationHeader h3 {
+    font-size: 1.5rem;
+  }
+
+  .destinationHeader p {
+    font-size: 1rem;
+  }
+
   .cta {
-    padding: 4rem 0;
+    padding: 2rem 1rem;
   }
-  
+
   .cta h2 {
-    font-size: 2rem;
+    font-size: 1.75rem;
+  }
+
+  .cta p {
+    font-size: 1.1rem;
   }
 }
 
-@media (max-width: 640px) {
-  .hero {
-    padding: 2rem 1rem;
+@media (max-width: 480px) {
+  .sectionTitle {
+    font-size: 1.35rem;
+    margin-bottom: 1.5rem;
   }
-  
-  .heroButtons {
-    flex-direction: column;
-    align-items: center;
+
+  .features {
+    padding: 1.5rem 0;
   }
-  
-  .primaryButton,
-  .secondaryButton {
-    width: 100%;
-    text-align: center;
-    max-width: 300px;
+
+  .featureGrid {
+    gap: 1rem;
+  }
+
+  .feature {
+    padding: 1rem;
+  }
+
+  .feature h3 {
+    font-size: 1.1rem;
+  }
+
+  .propertyGrid {
+    gap: 1rem;
+  }
+
+  .destinationSection {
+    margin-bottom: 1.5rem;
+  }
+
+  .destinationHeader {
+    margin-bottom: 1rem;
+  }
+
+  .destinationHeader h3 {
+    font-size: 1.2rem;
+  }
+
+  .destinationHeader p {
+    font-size: 0.875rem;
+  }
+
+  .cta {
+    padding: 1.75rem 1rem;
+  }
+
+  .cta h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .cta p {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ctaButton {
+    padding: 0.9rem 1.75rem;
+    font-size: 0.95rem;
   }
 }

@@ -9,24 +9,55 @@ import styles from './page.module.css';
 function ImoveisContent() {
   const searchParams = useSearchParams();
   const cityFilter = searchParams.get('city');
-  
+
   const [filteredProperties, setFilteredProperties] = useState(properties);
   const [activeFilter, setActiveFilter] = useState(cityFilter || 'all');
+  const [bedroomFilter, setBedroomFilter] = useState('all');
+  const [sortBy, setSortBy] = useState('price-low');
 
   useEffect(() => {
     if (cityFilter) {
-      setFilteredProperties(getPropertiesByCity(cityFilter));
       setActiveFilter(cityFilter);
     }
-  }, [cityFilter]);
+    applyFilters();
+  }, [cityFilter, activeFilter, bedroomFilter, sortBy]);
+
+  const applyFilters = () => {
+    let filtered = [...properties];
+
+    // City filter
+    if (activeFilter !== 'all') {
+      filtered = filtered.filter(p => p.city === activeFilter);
+    }
+
+    // Bedroom filter
+    if (bedroomFilter !== 'all') {
+      const bedrooms = parseInt(bedroomFilter);
+      filtered = filtered.filter(p => p.bedrooms === bedrooms);
+    }
+
+    // Sort
+    if (sortBy === 'price-low') {
+      filtered.sort((a, b) => {
+        const priceA = parseFloat(a.price.replace(/[^0-9.,]/g, '').replace(',', '.'));
+        const priceB = parseFloat(b.price.replace(/[^0-9.,]/g, '').replace(',', '.'));
+        return priceA - priceB;
+      });
+    } else if (sortBy === 'price-high') {
+      filtered.sort((a, b) => {
+        const priceA = parseFloat(a.price.replace(/[^0-9.,]/g, '').replace(',', '.'));
+        const priceB = parseFloat(b.price.replace(/[^0-9.,]/g, '').replace(',', '.'));
+        return priceB - priceA;
+      });
+    } else if (sortBy === 'guests') {
+      filtered.sort((a, b) => b.guests - a.guests);
+    }
+
+    setFilteredProperties(filtered);
+  };
 
   const handleFilterChange = (filter) => {
     setActiveFilter(filter);
-    if (filter === 'all') {
-      setFilteredProperties(properties);
-    } else {
-      setFilteredProperties(getPropertiesByCity(filter));
-    }
   };
 
   const getFilterTitle = () => {
@@ -58,25 +89,57 @@ function ImoveisContent() {
           <h1 className={styles.title}>{getFilterTitle()}</h1>
           <p className={styles.description}>{getFilterDescription()}</p>
           
-          <div className={styles.filters}>
-            <button
-              className={`${styles.filterButton} ${activeFilter === 'all' ? styles.active : ''}`}
-              onClick={() => handleFilterChange('all')}
-            >
-              🌍 Todos ({properties.length})
-            </button>
-            <button
-              className={`${styles.filterButton} ${activeFilter === 'buzios' ? styles.active : ''}`}
-              onClick={() => handleFilterChange('buzios')}
-            >
-              🇧🇷 Búzios ({properties.filter(p => p.city === 'buzios').length})
-            </button>
-            <button
-              className={`${styles.filterButton} ${activeFilter === 'orlando' ? styles.active : ''}`}
-              onClick={() => handleFilterChange('orlando')}
-            >
-              🇺🇸 Orlando ({properties.filter(p => p.city === 'orlando').length})
-            </button>
+          <div className={styles.filterBar}>
+            <div className={styles.filterGroup}>
+              <label className={styles.filterLabel}>Destino</label>
+              <div className={styles.filters}>
+                <button
+                  className={`${styles.filterButton} ${activeFilter === 'all' ? styles.active : ''}`}
+                  onClick={() => handleFilterChange('all')}
+                >
+                  🌍 Todos
+                </button>
+                <button
+                  className={`${styles.filterButton} ${activeFilter === 'buzios' ? styles.active : ''}`}
+                  onClick={() => handleFilterChange('buzios')}
+                >
+                  🇧🇷 Búzios
+                </button>
+                <button
+                  className={`${styles.filterButton} ${activeFilter === 'orlando' ? styles.active : ''}`}
+                  onClick={() => handleFilterChange('orlando')}
+                >
+                  🇺🇸 Orlando
+                </button>
+              </div>
+            </div>
+
+            <div className={styles.filterGroup}>
+              <label className={styles.filterLabel}>Quartos</label>
+              <select
+                className={styles.selectFilter}
+                value={bedroomFilter}
+                onChange={(e) => setBedroomFilter(e.target.value)}
+              >
+                <option value="all">Todos</option>
+                <option value="2">2 quartos</option>
+                <option value="3">3 quartos</option>
+                <option value="4">4+ quartos</option>
+              </select>
+            </div>
+
+            <div className={styles.filterGroup}>
+              <label className={styles.filterLabel}>Ordenar por</label>
+              <select
+                className={styles.selectFilter}
+                value={sortBy}
+                onChange={(e) => setSortBy(e.target.value)}
+              >
+                <option value="price-low">Menor preço</option>
+                <option value="price-high">Maior preço</option>
+                <option value="guests">Mais hóspedes</option>
+              </select>
+            </div>
           </div>
         </div>
 
@@ -84,6 +147,14 @@ function ImoveisContent() {
           <span className={styles.resultsCount}>
             {filteredProperties.length} {filteredProperties.length === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}
           </span>
+          {(bedroomFilter !== 'all' || activeFilter !== 'all') && (
+            <button className={styles.clearFilters} onClick={() => {
+              setActiveFilter('all');
+              setBedroomFilter('all');
+            }}>
+              Limpar filtros
+            </button>
+          )}
         </div>
 
         {filteredProperties.length > 0 ? (

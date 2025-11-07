@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Coastal Stays - Imóveis em Búzios e Orlando",
+  title: "Fabrichini Rentals - Imóveis em Búzios e Orlando",
   description: "Descubra os melhores imóveis para aluguel em Búzios (RJ) e Orlando (FL). Casas, apartamentos e lofts selecionados para suas férias perfeitas.",
 };
 

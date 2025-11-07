@@ -6,7 +6,7 @@ export default function Footer() {
       <div className={styles.container}>
         <div className={styles.content}>
           <div className={styles.section}>
-            <h3>Coastal Stays</h3>
+            <h3>Fabrichini Rentals</h3>
             <p>Imóveis selecionados em Búzios e Orlando para suas melhores férias.</p>
           </div>
           
@@ -21,7 +21,7 @@ export default function Footer() {
           <div className={styles.section}>
             <h4>Contato</h4>
             <ul>
-              <li>📧 contato@coastalstays.com</li>
+              <li>📧 contato@fabrichinirentals.com</li>
               <li>📱 (22) 99999-9999</li>
               <li>🌐 WhatsApp disponível</li>
             </ul>
@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
         
         <div className={styles.bottom}>
-          <p>&copy; 2024 Coastal Stays. Todos os direitos reservados.</p>
+          <p>&copy; 2024 Fabrichini Rentals. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

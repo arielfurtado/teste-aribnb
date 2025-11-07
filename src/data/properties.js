@@ -6,15 +6,15 @@ export const properties = [
     city: "buzios",
     price: "R$ 450/noite",
     images: [
-      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1586227740560-8cf2732c1531?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",
     description: "Apartamento aconchegante com vista deslumbrante para o mar, localizado no coração de Búzios. Perfeito para casais em busca de romance e tranquilidade.",
     amenities: [
       "Ar-condicionado",
-      "Wi-Fi gratuito", 
+      "Wi-Fi gratuito",
       "Cozinha completa",
       "Varanda com vista mar",
       "TV a cabo",
@@ -33,10 +33,11 @@ export const properties = [
     city: "buzios",
     price: "R$ 780/noite",
     images: [
-      "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop",
     description: "Casa ampla a poucos metros da famosa Praia de Geribá. Ideal para famílias que buscam conforto e proximidade com uma das praias mais belas de Búzios.",
     amenities: [
       "Ar-condicionado",
@@ -137,10 +138,11 @@ export const properties = [
     city: "orlando",
     price: "$180/night",
     images: [
-      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1560185007-5f0bb1866cab?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1560185007-5f0bb1866cab?w=800&h=600&fit=crop",
     description: "Luxurious condo just minutes from Disney World. Perfect for families with spacious rooms, modern amenities, and resort-style facilities.",
     amenities: [
       "Central air conditioning",
@@ -160,13 +162,14 @@ export const properties = [
     id: 7,
     title: "Modern Apartment - Universal Studios",
     location: "Orlando, FL",
-    city: "orlando", 
+    city: "orlando",
     price: "$120/night",
     images: [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=800&h=600&fit=crop",
     description: "Contemporary apartment near Universal Studios with sleek design and all modern conveniences. Great location for theme park enthusiasts.",
     amenities: [
       "Air conditioning",
@@ -189,15 +192,16 @@ export const properties = [
     city: "orlando",
     price: "$320/night",
     images: [
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&h=600&fit=crop",
     description: "Stunning villa with private pool and game room. Perfect for large families or groups looking for luxury and entertainment in Orlando.",
     amenities: [
       "Central air conditioning",
       "Free Wi-Fi",
-      "Gourmet kitchen", 
+      "Gourmet kitchen",
       "Private pool",
       "Game room",
       "2-car garage"
@@ -215,10 +219,10 @@ export const properties = [
     city: "orlando",
     price: "$95/night",
     images: [
-      "https://images.unsplash.com/photo-1493663284031-b7e3aaa4c4bc?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&h=600&fit=crop",
       "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop"
     ],
-    mainImage: "https://images.unsplash.com/photo-1493663284031-b7e3aaa4c4bc?w=800&h=600&fit=crop",
+    mainImage: "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&h=600&fit=crop",
     description: "Stylish loft in downtown Orlando with city views. Walking distance to restaurants, bars, and entertainment venues.",
     amenities: [
       "Air conditioning",
